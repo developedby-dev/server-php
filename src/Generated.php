@@ -10,7 +10,7 @@ namespace Bydev;
 /** 이 패키지가 따르는 동작 명세 판. */
 final class Spec
 {
-    public const VERSION = '1.2.0';
+    public const VERSION = '1.2.2';
 }
 
 /** 에러 코드 — API(contracts ERROR_CODES)와 SDK(명세 3.3). 분기는 이 값으로 한다. */
@@ -42,6 +42,7 @@ final class Codes
     public const TEST_MODE_ONLY = 'TEST_MODE_ONLY';
     public const INTERNAL_ERROR = 'INTERNAL_ERROR';
     public const ENTITLEMENT_VERSION_NOT_COVERED = 'ENTITLEMENT_VERSION_NOT_COVERED';
+    public const APP_VERSION_BLOCKED = 'APP_VERSION_BLOCKED';
     public const NETWORK_ERROR = 'NETWORK_ERROR';
     public const PROTOCOL_ERROR = 'PROTOCOL_ERROR';
     public const STORAGE_FAILED = 'STORAGE_FAILED';
@@ -58,7 +59,7 @@ final class Codes
 /** 규칙 (sdks/spec/rules.json). */
 final class Rules
 {
-    public const SPEC_VERSION = '1.2.0';
+    public const SPEC_VERSION = '1.2.2';
     public const API = 'v1';
     public const USER_AGENT_LANGUAGES = ['typescript', 'dotnet', 'swift', 'kotlin', 'python', 'go', 'rust', 'c'];
     public const USER_AGENT_PATTERN = '^bydev-(typescript|dotnet|swift|kotlin|python|go|rust|c)/[0-9]+\\.[0-9]+\\.[0-9]+(-[0-9A-Za-z.-]+)?( .+)?$';
